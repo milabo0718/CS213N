@@ -17,11 +17,13 @@ CODE=(
 # that the generated pdf is
 # in order of questions
 NOTEBOOKS=(
-	"BatchNormalization.ipynb"
-	"Dropout.ipynb"
-	"ConvolutionalNetworks.ipynb"
-	"PyTorch.ipynb"
-  	"RNN_Captioning_pytorch.ipynb"
+  "FullyConnectedNets.ipynb"
+  "BatchNormalization.ipynb"
+  "Dropout.ipynb"
+  "ConvolutionalNetworks.ipynb"
+  "PyTorch.ipynb"
+  "Network_Visualization.ipynb"
+  "RNN_Captioning_pytorch.ipynb"
 )
 FILES=( "${CODE[@]}" "${NOTEBOOKS[@]}" )
 
